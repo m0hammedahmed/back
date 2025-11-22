@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Premium Shopify Fashion Store",
+    "client": "Fashion Brand",
+    "status": "completed",
+    "progress": 100,
+    "revenue": 12000,
+    "deadline": "2025-11-15",
+    "team": 3,
+    "mediaType": "image",
+    "mediaUrl": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=900&h=600&fit=crop",
+    "projectLink": "https://example.com/fashion-shopify",
+    "review": "4pixels delivered a stunning Shopify store that increased our sales and brand trust."
+  },
+  {
+    "id": 2,
+    "name": "ERP Integration for Retail",
+    "client": "Retail Solutions Inc.",
+    "status": "active",
+    "progress": 70,
+    "revenue": 20000,
+    "deadline": "2026-02-05",
+    "team": 4,
+    "mediaType": "image",
+    "mediaUrl": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=900&h=600&fit=crop",
+    "projectLink": "https://example.com/retail-erp",
+    "review": "Smooth ERP integration with clear dashboards and automation across departments."
+  }
+]

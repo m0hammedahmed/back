@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Custom Ecommerce Development",
+    "description": "Tailored ecommerce platforms for your brand.",
+    "price": 5000,
+    "category": "Development"
+  },
+  {
+    "id": 2,
+    "name": "Shopify Store Setup",
+    "description": "Professional Shopify configuration and theme setup.",
+    "price": 2000,
+    "category": "Ecommerce"
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "email": "admin@4pixels.com",
+    "passwordHash": "$2a$10$0U2Jtb1DTZekRG2xpAeuCeNfA7.mAVDukXsI6EFTnsJLcZOIoWmNe",
+    "role": "admin",
+    "name": "Admin User"
+  },
+  {
+    "id": 2,
+    "email": "user@4pixels.com",
+    "passwordHash": "$2a$10$uBvnTNsMjLeLsM43VsTl8OR.QKA2ZcuuIylXrWUS/35o3h3dUTBO6",
+    "role": "user",
+    "name": "Regular User"
+  }
+]
